@@ -22,3 +22,13 @@ section, .page { padding: 64px 6vw; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .cards article { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
 .site-footer { border-top: 1px solid var(--line); font-size: 14px; }
+.pricing .cards article { display: flex; flex-direction: column; }
+.pricing h3 { margin: 0; }
+.pricing .price { margin: 4px 0 12px; font-size: 24px; font-weight: 700; }
+.pricing ul { margin: 0 0 16px; padding-left: 20px; }
+.pricing article > a:last-child { margin-top: auto; font-weight: 600; }
+@media (max-width: 600px) {
+  .site-header { flex-wrap: wrap; gap: 8px; }
+  .site-header nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .site-header nav a { margin-left: 0; }
+}
