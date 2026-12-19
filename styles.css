@@ -1,0 +1,24 @@
+:root {
+  --ink: #102a39;
+  --paper: #ffffff;
+  --mist: #eef5f9;
+  --accent: #086b91;
+  --line: #d5e3ea;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.5; }
+a { color: var(--accent); }
+.site-header, .site-footer { display: flex; justify-content: space-between; align-items: center; padding: 20px 6vw; }
+.site-header nav a { margin-left: 24px; text-decoration: none; color: var(--ink); }
+.logo { font-weight: 700; text-decoration: none; color: var(--ink); font-size: 20px; }
+section, .page { padding: 64px 6vw; }
+.hero { background: var(--mist); }
+.hero h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.1; max-width: 16ch; margin: 0 0 16px; }
+.hero p { font-size: 20px; max-width: 46ch; }
+.button { display: inline-block; margin-top: 16px; padding: 12px 20px; border-radius: 8px; background: var(--accent); color: #fff; text-decoration: none; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.cards article { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.site-footer { border-top: 1px solid var(--line); font-size: 14px; }
